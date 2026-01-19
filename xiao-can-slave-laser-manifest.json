@@ -1,0 +1,17 @@
+{
+  "name": "Xiao CAN Slave Laser",
+  "version": "v2026.01.19-2",
+  "home_assistant_domain": "UC2-ESP32",
+  "funding_url": "https://github.com/youseetoo/uc2-esp32",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://cdn.jsdelivr.net/gh/youseetoo/uc2-esp32-binaries@v2026.01.19-2/xiao-can-slave-laser.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

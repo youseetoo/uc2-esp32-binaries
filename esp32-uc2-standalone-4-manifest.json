@@ -1,0 +1,17 @@
+{
+  "name": "UC2 Standalone V4",
+  "version": "v2026.01.19-2",
+  "home_assistant_domain": "UC2-ESP32",
+  "funding_url": "https://github.com/youseetoo/uc2-esp32",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "https://cdn.jsdelivr.net/gh/youseetoo/uc2-esp32-binaries@v2026.01.19-2/esp32-uc2-standalone-4.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
