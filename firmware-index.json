@@ -1,0 +1,29 @@
+{
+  "version": "v2026.0.0-alpha.1",
+  "generated": "2026-02-10T07:26:11Z",
+  "repository": "youseetoo/uc2-esp32",
+  "cdn_base": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.1",
+  "firmware": [
+    {
+      "id": "seeed_xiao_esp32s3_ledring",
+      "name": "Xiao LED Ring",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.1/seeed_xiao_esp32s3_ledring-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.1/seeed_xiao_esp32s3_ledring.bin"
+    },
+    {
+      "id": "seeed_xiao_esp32s3_ledservo",
+      "name": "Xiao LED & Servo",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.1/seeed_xiao_esp32s3_ledservo-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.1/seeed_xiao_esp32s3_ledservo.bin"
+    },
+    {
+      "id": "waveshare_esp32s3_ledarray",
+      "name": "Waveshare ESP32S3 Matrix",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.1/waveshare_esp32s3_ledarray-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.1/waveshare_esp32s3_ledarray.bin"
+    }
+  ]
+}
