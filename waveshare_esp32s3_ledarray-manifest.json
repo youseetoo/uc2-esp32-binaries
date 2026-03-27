@@ -1,0 +1,17 @@
+{
+  "name": "Waveshare ESP32S3 Matrix",
+  "version": "v2026.0.0-alpha.3",
+  "home_assistant_domain": "UC2-ESP32",
+  "funding_url": "https://github.com/youseetoo/uc2-esp32",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.3/waveshare_esp32s3_ledarray.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
