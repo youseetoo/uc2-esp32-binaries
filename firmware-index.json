@@ -1,0 +1,127 @@
+{
+  "version": "v2026.0.0-alpha.7",
+  "generated": "2026-06-11T12:45:26Z",
+  "repository": "youseetoo/uc2-esp32",
+  "cdn_base": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7",
+  "firmware": [
+    {
+      "id": "esp32-uc2-standalone-2",
+      "name": "UC2 Standalone V2",
+      "chipFamily": "ESP32",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-standalone-2-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-standalone-2.bin"
+    },
+    {
+      "id": "esp32-uc2-standalone-3",
+      "name": "UC2 Standalone V3",
+      "chipFamily": "ESP32",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-standalone-3-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-standalone-3.bin"
+    },
+    {
+      "id": "esp32-uc2-standalone-4",
+      "name": "UC2 Standalone V4",
+      "chipFamily": "ESP32",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-standalone-4-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-standalone-4.bin"
+    },
+    {
+      "id": "esp32-uc2-wemos",
+      "name": "UC2 WEMOS D1 R32",
+      "chipFamily": "ESP32",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-wemos-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/esp32-uc2-wemos.bin"
+    },
+    {
+      "id": "seeed_xiao_esp32s3",
+      "name": "Xiao ESP32S3 ODMR",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/seeed_xiao_esp32s3-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/seeed_xiao_esp32s3.bin"
+    },
+    {
+      "id": "seeed_xiao_esp32s3_ledring",
+      "name": "Xiao LED Ring",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/seeed_xiao_esp32s3_ledring-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/seeed_xiao_esp32s3_ledring.bin"
+    },
+    {
+      "id": "seeed_xiao_esp32s3_ledservo",
+      "name": "Xiao LED & Servo",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/seeed_xiao_esp32s3_ledservo-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/seeed_xiao_esp32s3_ledservo.bin"
+    },
+    {
+      "id": "uc2-can-bridge-ps4-usbhost",
+      "name": "UC2 CAN Bridge PS4 USB",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-bridge-ps4-usbhost-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-bridge-ps4-usbhost.bin"
+    },
+    {
+      "id": "uc2-can-master",
+      "name": "UC2 CAN Master",
+      "chipFamily": "ESP32",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-master-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-master.bin"
+    },
+    {
+      "id": "uc2-can-slave-accelmotor",
+      "name": "UC2 CAN Slave AccelMotor",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-accelmotor-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-accelmotor.bin"
+    },
+    {
+      "id": "uc2-can-slave-galvo",
+      "name": "UC2 CAN Slave Galvo",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-galvo-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-galvo.bin"
+    },
+    {
+      "id": "uc2-can-slave-gpio",
+      "name": "UC2 CAN Slave GPIO",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-gpio-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-gpio.bin"
+    },
+    {
+      "id": "uc2-can-slave-laser",
+      "name": "UC2 CAN Slave Laser",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-laser-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-laser.bin"
+    },
+    {
+      "id": "uc2-can-slave-led",
+      "name": "UC2 CAN Slave LED",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-led-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-led.bin"
+    },
+    {
+      "id": "uc2-can-slave-motor",
+      "name": "UC2 CAN Slave Motor",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-motor-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-slave-motor.bin"
+    },
+    {
+      "id": "uc2-can-standalone-v4",
+      "name": "UC2 CAN Standalone V4",
+      "chipFamily": "ESP32",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-standalone-v4-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/uc2-can-standalone-v4.bin"
+    },
+    {
+      "id": "waveshare_esp32s3_ledarray",
+      "name": "Waveshare ESP32S3 Matrix",
+      "chipFamily": "ESP32-S3",
+      "manifest": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/waveshare_esp32s3_ledarray-manifest.json",
+      "binary": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.7/waveshare_esp32s3_ledarray.bin"
+    }
+  ]
+}
