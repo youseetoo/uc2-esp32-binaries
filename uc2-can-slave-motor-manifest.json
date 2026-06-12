@@ -1,0 +1,17 @@
+{
+  "name": "UC2 CAN Slave Motor",
+  "version": "v2026.0.0-alpha.9",
+  "home_assistant_domain": "UC2-ESP32",
+  "funding_url": "https://github.com/youseetoo/uc2-esp32",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-alpha.9/uc2-can-slave-motor.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
