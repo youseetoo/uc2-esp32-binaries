@@ -1,0 +1,17 @@
+{
+  "name": "UC2 CAN Master",
+  "version": "v2026.0.0-beta.2",
+  "home_assistant_domain": "UC2-ESP32",
+  "funding_url": "https://github.com/youseetoo/uc2-esp32",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/youseetoo/uc2-esp32-binaries/refs/heads/v2026.0.0-beta.2/uc2-can-master.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
